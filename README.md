@@ -21,3 +21,5 @@ For assistants, read in this order:
 3. `imgn8-android/PHASE2_EXECUTION_GUIDE.md`, `QUICK_START_PHASE2.md`, `PHASE2_DAY_BY_DAY.md` – what to do next.
 4. `imgn8-android/os/IMGN8N/00_ADMIN/Roadmaps/` – roadmap and schedule.
 5. `imgn8-android/os/DATA.IMGN/Inbox/CopilotBridge/PDFHandoffs/` – planning handoffs.
+
+ChatGPT/assistant design contributions: follow `imgn8-android/docs/design/CHATGPT_DESIGN_INTAKE.md`.
