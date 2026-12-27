@@ -1,7 +1,8 @@
 # IMGN8N status and to-do list (2026-12-27)
 
 ## Done
-8 tests passed 20 runs in a row in a cloud Linux workspace. Nothing has run on the Moto or REVVL.
+8 tests passed 20 runs in a row in a cloud Linux workspace. On 2026-12-27 the service started on the Moto and answered a ping.
+Nothing has run on the REVVL.
 
 - [x] Phone service, command client, text dashboard
 - [x] Checksummed file transfer, access tokens, audit log
@@ -13,7 +14,8 @@
 - [x] Start-after-reboot and Wi-Fi connect scripts (not tested on a phone)
 
 ## To do
-- [ ] Set up the Moto by itself (see README, "Moto only")
+- [x] Set up the Moto by itself (see README, "Moto only")
+- [ ] Find why the service crashed 6 times on first start (~/.imgn8/logs/daemon.log)
 - [ ] Retry pairing from the REVVL, then `sh scripts/connect.sh MOTO_IP:PORT`
 - [ ] Set up start-after-reboot with Termux:Boot
 - [ ] Check battery, heat and recovery after Android closes Termux
