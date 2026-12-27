@@ -1,0 +1,10 @@
+{
+  "commands": {
+    "uptime": ["uptime"],
+    "disk": ["df", "-h", "."],
+    "list": ["ls", "-la"]
+  },
+  "processes": {
+    "heartbeat": {"argv": ["sh", "-c", "while true; do date; sleep 30; done"]}
+  }
+}
