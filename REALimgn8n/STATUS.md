@@ -17,6 +17,7 @@ Nothing has run on the REVVL.
 - [x] Set up the Moto by itself (see README, "Moto only")
 - [x] Old crashes (Dec 24): no Python found; the supervisor now says so
 - [x] Fixed: status screen failed on the Moto (no os.getloadavg)
+- [x] scripts/check.sh prints an integrity report for pasting
 - [ ] Retry pairing from the REVVL, then `sh scripts/connect.sh MOTO_IP:PORT`
 - [ ] Set up start-after-reboot with Termux:Boot
 - [ ] Check battery, heat and recovery after Android closes Termux
