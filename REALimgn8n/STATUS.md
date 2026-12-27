@@ -38,3 +38,7 @@
 - Install Termux and its add-ons from the same source (such as F-Droid)
 - Other apps on the Moto can reach the local port; tokens protect it, so never commit them
 - This repo is public; decide whether it should be private
+
+## Later: automatic connection away from the desk
+- [ ] Make connecting the devices automatic when working away from the desk
+- Options to check: start at boot (Termux:Boot), a private network such as Tailscale, a self-reconnecting script
