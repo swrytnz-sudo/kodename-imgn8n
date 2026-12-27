@@ -3,9 +3,18 @@ import os
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 from imgn8 import services
 from tests.test_e2e import alive
+
+
+class Health(unittest.TestCase):
+    def test_works_without_getloadavg(self):
+        with mock.patch.object(os, "getloadavg", create=True) as load:
+            del os.getloadavg
+            self.assertIsNone(services.health(tempfile.gettempdir())["load"])
+            del load
 
 
 class Processes(unittest.TestCase):

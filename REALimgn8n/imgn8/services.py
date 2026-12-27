@@ -345,7 +345,7 @@ def health(root):
     """Best-effort metrics; a field is null where the device will not expose it."""
     out = {"time": int(time.time()), "disk_free_mb": shutil.disk_usage(root).free >> 20,
            "load": None, "mem_available_mb": None, "battery": None}
-    with contextlib.suppress(OSError):
+    with contextlib.suppress(OSError, AttributeError):  # missing on some Android
         out["load"] = os.getloadavg()
     with contextlib.suppress(OSError, ValueError), open("/proc/meminfo") as f:
         for line in f:
