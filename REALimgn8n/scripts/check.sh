@@ -5,9 +5,13 @@ PYTHON=$(command -v python || command -v python3)
 [ -n "$PYTHON" ] || { echo "python not found"; exit 1; }
 
 echo "== code"
-git log -1 --format='commit %h %cd %s' --date=short 2>/dev/null || echo "not a git copy"
-changed=$(git status --porcelain . 2>/dev/null)
-echo "${changed:-no local changes}"
+echo "folder: $(pwd -P)"
+if git log -1 --format='commit %h %cd %s' --date=short; then
+    changed=$(git status --porcelain .)
+    echo "${changed:-no local changes}"
+else
+    echo "cannot read git history (message above)"
+fi 2>&1
 
 echo "== service"
 sh scripts/phone.sh status
