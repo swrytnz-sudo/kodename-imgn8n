@@ -13,6 +13,7 @@ umask 077
 mkdir -p "$home" && chmod 700 "$home" || exit 1
 
 say() { echo "$(date '+%Y-%m-%d %H:%M:%S') supervisor: $*"; }
+[ -n "$PYTHON" ] || { say "python not found; run: pkg install python"; exit 1; }
 
 # One supervisor at a time. A stale pid file (dead or reused PID) is replaced.
 old=$(cat "$pidfile" 2>/dev/null)

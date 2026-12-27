@@ -15,7 +15,7 @@ Nothing has run on the REVVL.
 
 ## To do
 - [x] Set up the Moto by itself (see README, "Moto only")
-- [ ] Find why the service crashed 6 times on first start (~/.imgn8/logs/daemon.log)
+- [x] Old crashes (Dec 24): no Python found; the supervisor now says so
 - [ ] Retry pairing from the REVVL, then `sh scripts/connect.sh MOTO_IP:PORT`
 - [ ] Set up start-after-reboot with Termux:Boot
 - [ ] Check battery, heat and recovery after Android closes Termux
